@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Rock Paper Scissors Game</title>
+</head>
+
+<body>
+    <div id="nav">
+        <h1>Play the Game</h1>
+    </div>
+    <div class="mid">
+        <div class="midrap1">
+            <div class="roc">
+                <div class="img1 effect" id="rock">
+                    <img src="./images/rock.png" alt="first img">
+                </div>
+                <div class="txt1">
+                    <h1>Rock</h1>
+                </div>
+            </div>
+            <div class="pap">
+                <div class="img2 effect" id="paper">
+                    <img src="./images/paper.png" alt="second img">
+                </div>
+                <div class="txt2">
+                    <h2>Paper</h2>
+                </div>
+            </div>
+            <div class="sci">
+                <div class="img3 effect" id="scissor">
+                    <img src="./images/scissor.png" alt="third img">
+                </div>
+                <div class="txt3">
+                    <h3>Scissor</h3>
+                </div>
+            </div>
+        </div>
+        <div class="scoreboard">
+            <div class="score">
+                <p id="user-score">0</p>
+                <p>User</p>
+            </div>
+            <div class="score">
+                <p><input type="number" id="target-score" min="1"></p>
+                <p><button id="btnsize" onclick="setscore()">Set Score</button></p>
+            </div>
+            <div class="score">
+                <p id="comp-score">0</p>
+                <p>Comp</p>
+            </div>
+        </div>
+        <div class="text">
+            <h1 id="change">Enjoy the gamme!</h1>
+        </div>
+    </div>
+    <script src="javaScript.js"></script>
+</body>
+
+</html>
