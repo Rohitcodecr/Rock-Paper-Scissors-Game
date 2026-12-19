@@ -172,7 +172,7 @@
 ); */
     margin: auto;
     display: grid;
-    grid-template-columns: auto auto auto;
+    grid-template-columns: auto auto;
 }
 .score{
     width: 300px;
@@ -195,14 +195,6 @@
 .text h1{
     font-size: 38px;
     color: black;
-    text-align: center;
-}
-#btnsize {
-    font-size: 28px;
-}
-input {
-    font-size: 25px;
-    height: 5vh;
     text-align: center;
 }
 body {
