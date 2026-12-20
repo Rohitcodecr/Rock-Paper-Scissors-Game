@@ -18,11 +18,11 @@ const msg = document.querySelector("#change");
 
 
 
-const drawGame = () => {
+const drawGame = (choice) => {
     console.log("Game was draw");
-    msg.innerText = "Game Was draw";
-    msg.style.backgroundColor = "rgba(135deg, #e88936, #ffb45e)";
-    msg.style.color = "black";
+    msg.innerText = `Game was draw! You both chose same`;
+    msg.style.backgroundColor = "orange";
+    msg.style.color = "black";  
 };
 
 
