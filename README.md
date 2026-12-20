@@ -21,7 +21,7 @@ A simple and interactive Rock Paper Scissors game built using HTML, CSS, and Jav
 
 
 ## 📸 Preview
-![Rock Paper Scissor Game](image-1.png)
+![Rock Paper Scissor Game]!(image-1.png)
 
 
 ## 👨‍💻 Author
